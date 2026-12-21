@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <title>PrimeServ | Facilities, limpeza, manutenção e terceirização de serviços</title>
+  <meta name="description" content="A PrimeServ oferece soluções corporativas em facilities, terceirização de serviços, limpeza e conservação, jardinagem, manutenção e apoio administrativo. Solicite um orçamento.">
+  <meta name="theme-color" content="#102A43">
+  <meta name="robots" content="index, follow">
+
+  <!-- Canonical: definido por assets/js/config.js (siteUrl) ou substitua aqui pelo domínio final -->
+  <!-- <link rel="canonical" href="https://SEU-DOMINIO.com.br/"> -->
+
+  <!-- Open Graph (trocar SEU-DOMINIO.com.br pelo domínio final antes de publicar) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="PrimeServ">
+  <meta property="og:title" content="PrimeServ | Soluções que mantêm sua empresa em movimento">
+  <meta property="og:description" content="Serviços especializados para apoiar a operação, a organização e o funcionamento da sua empresa.">
+  <meta property="og:url" content="https://SEU-DOMINIO.com.br/">
+  <meta property="og:image" content="https://SEU-DOMINIO.com.br/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Fontes: Manrope (títulos) e Inter (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+
+  <link rel="preload" as="image" href="assets/images/hero-operacao.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Schema.org: apenas dados confirmados. Acrescente telefone, endereço e fundação após validação. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PrimeServ",
+    "description": "Serviços e soluções corporativas: facilities, terceirização de serviços, limpeza e conservação, jardinagem, manutenção e apoio administrativo."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- Sprite de ícones lineares (stroke 1.75, 24x24) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 40 40">
+      <rect width="40" height="40" rx="10" fill="var(--logo-bg, #102A43)"/>
+      <path d="M13 31V9h8.5a6.5 6.5 0 0 1 0 13H13" fill="none" stroke="var(--logo-fg, #fff)" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M21.5 22H26a4.5 4.5 0 0 1 0 9H18" fill="none" stroke="#13A6A0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-6 6-9 16-9 0 10-3 16-9 16z"/><path d="M4 21c3-6 6-9 11-11"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 12h6M9 16h4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+    <symbol id="i-usercheck" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l1.9-5.5A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M2 20h20M4 20V10l6 4v-4l6 4V4h4v16"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1-5h16l1 5M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 12v9h14v-9M10 21v-5h4v5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  </svg>
+
+  <!-- 5.1 HEADER -->
+  <header class="site-header" id="topo">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="PrimeServ — ir para o início">
+        <svg class="brand__mark" width="40" height="40" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand__name">Prime<span>Serv</span></span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio">Início</a></li>
+          <li><a class="nav__link" href="#empresa">Empresa</a></li>
+          <li><a class="nav__link" href="#servicos">Serviços</a></li>
+          <li><a class="nav__link" href="#diferenciais">Diferenciais</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="#orcamento">Solicitar orçamento</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <svg class="icon nav-toggle__open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon nav-toggle__close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- 5.2 HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light">Serviços e soluções corporativas</p>
+          <h1 id="hero-title">Sua empresa precisa de estrutura. <span>Nós cuidamos disso.</span></h1>
+          <p class="hero__lead">Serviços especializados para apoiar a operação, a organização e o funcionamento da sua empresa.</p>
+          <div class="hero__actions">
+            <a class="btn btn--accent btn--lg" href="#orcamento">Solicitar orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="#servicos">Conheça nossos serviços</a>
+          </div>
+          <ul class="hero__tags" aria-label="Áreas de atuação">
+            <li>Facilities</li><li>Limpeza e conservação</li><li>Manutenção</li><li>Apoio administrativo</li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <img src="assets/images/hero-operacao.webp" width="900" height="900" alt="Equipe uniformizada realizando limpeza e conservação em um saguão corporativo envidraçado" fetchpriority="high" decoding="async">
+          <div class="hero__badge" data-founded hidden>
+            <strong data-founded-year>1999</strong>
+            <span>de trajetória</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.3 APRESENTAÇÃO INSTITUCIONAL -->
+    <section class="section" id="empresa" aria-labelledby="empresa-title">
+      <div class="container split">
+        <div class="split__media reveal">
+          <img src="assets/images/institucional-reuniao.webp" width="1000" height="667" alt="Equipe corporativa reunida em mesa de trabalho analisando indicadores" loading="lazy" decoding="async">
+          <div class="since-card" data-founded hidden>
+            <span>Desde</span>
+            <strong data-founded-year>1999</strong>
+          </div>
+        </div>
+        <div class="split__content reveal">
+          <p class="eyebrow">Sobre a PrimeServ</p>
+          <h2 id="empresa-title">Experiência, compromisso e soluções para sua operação.</h2>
+          <!-- TEXTO PROVISÓRIO — requer aprovação da PrimeServ antes da publicação -->
+          <p>A PrimeServ é uma empresa de serviços e soluções corporativas. Atuamos ao lado de organizações que precisam de estrutura, rotina e confiabilidade para que a operação siga em frente.</p>
+          <p>Nosso propósito é cuidar do que sustenta o dia a dia da sua empresa, com planejamento, organização e proximidade no atendimento — para que sua equipe concentre energia no que é essencial ao negócio.</p>
+          <ul class="checklist">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Compromisso com a qualidade em cada atividade.</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Organização na rotina e clareza na comunicação.</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Soluções ajustadas à realidade de cada cliente.</li>
+          </ul>
+          <a class="btn btn--outline" href="#contato">Fale com nossa equipe</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.4 SERVIÇOS -->
+    <section class="section section--soft" id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Nossos serviços</p>
+          <h2 id="servicos-title">Soluções para cada frente da sua operação.</h2>
+          <p>Escolha a área que você precisa apoiar e conte com a PrimeServ para organizar a execução.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg></span>
+            <h3>Facilities</h3>
+            <p>Gestão integrada dos serviços de apoio ao funcionamento do ambiente corporativo, reunindo rotinas e equipes em uma operação organizada.</p>
+            <a class="card__link" href="#orcamento" data-service="Facilities" aria-label="Solicitar orçamento de Facilities">Solicitar orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+            <h3>Terceirização de serviços</h3>
+            <p>Profissionais dedicados a atividades operacionais da sua empresa, com acompanhamento da rotina e foco no que precisa ser entregue.</p>
+            <a class="card__link" href="#orcamento" data-service="Terceirização de serviços" aria-label="Solicitar orçamento de Terceirização de serviços">Solicitar orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></span>
+            <h3>Limpeza e conservação</h3>
+            <p>Higienização e conservação de ambientes corporativos, com rotinas planejadas conforme o uso e as características de cada espaço.</p>
+            <a class="card__link" href="#orcamento" data-service="Limpeza e conservação" aria-label="Solicitar orçamento de Limpeza e conservação">Solicitar orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></span>
+            <h3>Jardinagem</h3>
+            <p>Cuidado com áreas verdes e jardins, mantendo o entorno da sua empresa bem apresentado e agradável para quem circula por ali.</p>
+            <a class="card__link" href="#orcamento" data-service="Jardinagem" aria-label="Solicitar orçamento de Jardinagem">Solicitar orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg></span>
+            <h3>Manutenção</h3>
+            <p>Atendimento a demandas de conservação e pequenos reparos, para evitar que imprevistos interrompam o funcionamento do seu espaço.</p>
+            <a class="card__link" href="#orcamento" data-service="Manutenção" aria-label="Solicitar orçamento de Manutenção">Solicitar orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg></span>
+            <h3>Apoio administrativo</h3>
+            <p>Suporte às rotinas de escritório e aos processos internos, com organização e discrição para liberar o tempo da sua equipe.</p>
+            <a class="card__link" href="#orcamento" data-service="Apoio administrativo" aria-label="Solicitar orçamento de Apoio administrativo">Solicitar orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.5 DIFERENCIAIS -->
+    <section class="section" id="diferenciais" aria-labelledby="dif-title">
+      <div class="container diff">
+        <header class="diff__intro reveal">
+          <p class="eyebrow">Diferenciais</p>
+          <h2 id="dif-title">Uma parceria que simplifica sua operação.</h2>
+          <p>Princípios que orientam a forma como a PrimeServ trabalha com cada cliente.</p>
+        </header>
+        <!-- DIFERENCIAIS PROVISÓRIOS — validar com a PrimeServ antes de publicar -->
+        <ul class="diff__grid">
+          <li class="diff__item reveal">
+            <span class="diff__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+            <h3>Compromisso com a qualidade</h3>
+            <p>Atenção aos detalhes em cada atividade executada.</p>
+          </li>
+          <li class="diff__item reveal">
+            <span class="diff__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+            <h3>Organização operacional</h3>
+            <p>Rotinas estruturadas para dar previsibilidade ao dia a dia.</p>
+          </li>
+          <li class="diff__item reveal">
+            <span class="diff__icon"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span>
+            <h3>Soluções sob medida</h3>
+            <p>Propostas ajustadas às necessidades de cada cliente.</p>
+          </li>
+          <li class="diff__item reveal">
+            <span class="diff__icon"><svg class="icon" aria-hidden="true"><use href="#i-usercheck"/></svg></span>
+            <h3>Equipes preparadas</h3>
+            <p>Profissionais orientados para cada tipo de atividade.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5.6 SEGMENTOS ATENDIDOS -->
+    <section class="section section--soft" id="segmentos" aria-labelledby="seg-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Ambientes de atuação</p>
+          <h2 id="seg-title">Estrutura para diferentes tipos de empresa.</h2>
+          <p>Cada ambiente tem sua rotina. Adaptamos a solução ao seu.</p>
+        </header>
+        <!-- SEGMENTOS EDITÁVEIS — publicar somente após confirmar a atuação real da PrimeServ -->
+        <ul class="segments">
+          <li class="segment reveal"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg><h3>Escritórios e empresas</h3><p>Ambientes administrativos e corporativos.</p></li>
+          <li class="segment reveal"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg><h3>Condomínios e edifícios</h3><p>Áreas comuns e estruturas compartilhadas.</p></li>
+          <li class="segment reveal"><svg class="icon" aria-hidden="true"><use href="#i-factory"/></svg><h3>Indústrias e galpões</h3><p>Instalações de maior porte e uso intenso.</p></li>
+          <li class="segment reveal"><svg class="icon" aria-hidden="true"><use href="#i-grad"/></svg><h3>Instituições de ensino</h3><p>Espaços de circulação diária.</p></li>
+          <li class="segment reveal"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><h3>Saúde</h3><p>Ambientes com exigências específicas.</p></li>
+          <li class="segment reveal"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg><h3>Comércio e varejo</h3><p>Lojas e espaços abertos ao público.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5.7 CTA COMERCIAL -->
+    <section class="cta" id="cta" aria-labelledby="cta-title">
+      <div class="container cta__inner">
+        <div>
+          <h2 id="cta-title">Vamos encontrar a solução ideal para sua empresa?</h2>
+          <p>Conte um pouco sobre sua necessidade. Nossa equipe poderá orientar o próximo passo.</p>
+        </div>
+        <a class="btn btn--accent btn--lg" href="#orcamento">Solicitar proposta <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+
+    <!-- 5.8 FORMULÁRIO DE ORÇAMENTO -->
+    <section class="section" id="orcamento" aria-labelledby="orc-title">
+      <div class="container form-wrap">
+        <header class="form-wrap__intro reveal">
+          <p class="eyebrow">Orçamento</p>
+          <h2 id="orc-title">Solicite uma proposta.</h2>
+          <p>Preencha os dados ao lado e descreva sua necessidade. Os campos marcados com * são obrigatórios.</p>
+          <ul class="form-wrap__notes">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Informe o serviço de interesse.</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Descreva o ambiente e a rotina desejada.</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Retornaremos pelo contato informado.</li>
+          </ul>
+        </header>
+
+        <form class="form reveal" id="form-orcamento" name="orcamento" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="orcamento">
+          <p class="hp" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+          <div class="form__grid">
+            <div class="field">
+              <label for="f-nome">Nome completo *</label>
+              <input id="f-nome" name="nome" type="text" autocomplete="name" required minlength="5" aria-describedby="e-nome">
+              <p class="field__error" id="e-nome" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-empresa">Empresa *</label>
+              <input id="f-empresa" name="empresa" type="text" autocomplete="organization" required minlength="2" aria-describedby="e-empresa">
+              <p class="field__error" id="e-empresa" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-tel">Telefone / WhatsApp *</label>
+              <input id="f-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(00) 00000-0000" maxlength="15" required aria-describedby="e-tel">
+              <p class="field__error" id="e-tel" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">E-mail *</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+              <p class="field__error" id="e-email" role="alert"></p>
+            </div>
+            <div class="field field--full">
+              <label for="f-servico">Serviço de interesse *</label>
+              <select id="f-servico" name="servico" required aria-describedby="e-servico">
+                <option value="">Selecione uma opção</option>
+                <option>Facilities</option>
+                <option>Terceirização de serviços</option>
+                <option>Limpeza e conservação</option>
+                <option>Jardinagem</option>
+                <option>Manutenção</option>
+                <option>Apoio administrativo</option>
+                <option>Mais de um serviço / Não sei ainda</option>
+              </select>
+              <p class="field__error" id="e-servico" role="alert"></p>
+            </div>
+            <div class="field field--full">
+              <label for="f-msg">Descrição da necessidade *</label>
+              <textarea id="f-msg" name="mensagem" rows="5" required minlength="10" maxlength="1500" aria-describedby="e-msg"></textarea>
+              <p class="field__error" id="e-msg" role="alert"></p>
+            </div>
+            <div class="field field--full field--check">
+              <input id="f-priv" name="privacidade" type="checkbox" required aria-describedby="e-priv">
+              <label for="f-priv">Li e estou ciente da <a href="politica-privacidade.html" target="_blank" rel="noopener" data-privacy-link>política de privacidade</a>. *</label>
+              <p class="field__error" id="e-priv" role="alert"></p>
+            </div>
+          </div>
+
+          <button class="btn btn--primary btn--lg form__submit" type="submit">
+            <span class="btn__label">Enviar solicitação</span>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5.9 CONTATO -->
+    <section class="section section--soft" id="contato" aria-labelledby="contato-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Contato</p>
+          <h2 id="contato-title">Fale com a PrimeServ.</h2>
+          <p>Canais de atendimento comercial.</p>
+        </header>
+        <ul class="contact-grid">
+          <li class="contact-card reveal" data-contact="phone">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <h3>Telefone</h3><p class="contact-value"></p>
+          </li>
+          <li class="contact-card reveal" data-contact="whatsapp">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
+            <h3>WhatsApp</h3><p class="contact-value"></p>
+          </li>
+          <li class="contact-card reveal" data-contact="email">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+            <h3>E-mail</h3><p class="contact-value"></p>
+          </li>
+          <li class="contact-card reveal" data-contact="address">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <h3>Endereço</h3><p class="contact-value"></p>
+          </li>
+          <li class="contact-card reveal" data-contact="hours">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+            <h3>Horário de atendimento</h3><p class="contact-value"></p>
+          </li>
+          <li class="contact-card reveal" data-contact="social">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></span>
+            <h3>Redes sociais</h3>
+            <p class="contact-value"></p>
+            <ul class="social" aria-label="Redes sociais">
+              <li data-social="instagram" hidden><a href="#" target="_blank" rel="noopener" aria-label="Instagram da PrimeServ"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+              <li data-social="linkedin" hidden><a href="#" target="_blank" rel="noopener" aria-label="LinkedIn da PrimeServ"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+              <li data-social="facebook" hidden><a href="#" target="_blank" rel="noopener" aria-label="Facebook da PrimeServ"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5.10 FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#inicio" aria-label="PrimeServ — voltar ao início">
+          <svg class="brand__mark" width="40" height="40" aria-hidden="true" style="--logo-bg:#fff;--logo-fg:#102A43"><use href="#i-logo"/></svg>
+          <span class="brand__name">Prime<span>Serv</span></span>
+        </a>
+        <p>Soluções que mantêm sua empresa em movimento.</p>
+      </div>
+      <nav aria-label="Rodapé — navegação">
+        <h2 class="footer__title">Navegação</h2>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#empresa">Empresa</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Rodapé — serviços">
+        <h2 class="footer__title">Serviços</h2>
+        <ul>
+          <li><a href="#servicos">Facilities</a></li>
+          <li><a href="#servicos">Terceirização de serviços</a></li>
+          <li><a href="#servicos">Limpeza e conservação</a></li>
+          <li><a href="#servicos">Jardinagem</a></li>
+          <li><a href="#servicos">Manutenção</a></li>
+          <li><a href="#servicos">Apoio administrativo</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer__title">Contato</h2>
+        <ul class="footer__contact">
+          <li data-footer-contact="phone"></li>
+          <li data-footer-contact="email"></li>
+          <li data-footer-contact="address"></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="ano">2026</span> PrimeServ. Todos os direitos reservados.</p>
+      <a href="politica-privacidade.html" data-privacy-link>Política de privacidade</a>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante: só aparece quando um WhatsApp oficial é configurado em config.js -->
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp" hidden>
+    <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
+  </a>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/form.js" defer></script>
+</body>
+</html>

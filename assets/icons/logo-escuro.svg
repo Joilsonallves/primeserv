@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 40" role="img" aria-label="PrimeServ">
+  <!-- PROPOSTA VISUAL PROVISÓRIA — versão para fundo escuro. Substituir pelo logotipo oficial quando aprovado. -->
+  <rect width="40" height="40" rx="10" fill="#fff"/>
+  <path d="M13 31V9h8.5a6.5 6.5 0 0 1 0 13H13" fill="none" stroke="#102A43" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M21.5 22H26a4.5 4.5 0 0 1 0 9H18" fill="none" stroke="#13A6A0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="50" y="28" font-family="Manrope, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#fff" letter-spacing="-0.5">Prime<tspan fill="#13A6A0">Serv</tspan></text>
+</svg>
